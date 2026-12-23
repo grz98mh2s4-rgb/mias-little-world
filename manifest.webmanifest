@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Mia’s Little World",
+  "short_name": "Mias Welt",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#ffdda5",
+  "background_color": "#ffedd2",
+  "description": "Dein eigenes kleines Haus zum Spielen und Einrichten. Komplett auf Deutsch und auch offline spielbar.",
+  "categories": ["games", "kids", "entertainment"],
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icons/adaptive-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
