@@ -11,24 +11,17 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="description" content="Mia’s Little World – Vier gemütliche Zimmer, ein Garten, eigene Figuren und acht Haustiere. Kostenlos und im Querformat spielen.">
-  <title>Mia’s Little World · Meine tierischen Freunde</title>
+  <title>Mia’s Little World · Pfotenfreunde</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
   <link rel="preload" href="./fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./world.eace9abbd8c9.css">
+  <link rel="stylesheet" href="./world.ff8197c077fb.css">
   <script src="./start.b7e9cec9d195.js" defer></script>
-  <script id="game-code" src="./play.dfe68d935b3a.js" defer></script>
+  <script id="game-code" src="./play.256c6cd59f12.js" defer></script>
 </head>
 <body>
-  <aside id="rotate" aria-label="Bitte ins Querformat drehen">
-    <div><div id="turn-art"></div>
-      <h1>Bitte ins Querformat drehen</h1>
-      <p>Dreh dein Gerät oder mach dein Fenster breiter. Dann geht’s hier weiter.</p>
-      <small>Es dreht sich nichts? Prüfe die Ausrichtungssperre.</small>
-    </div>
-  </aside>
-  <div id="landscape">
+  <div id="frame"><div id="landscape">
   <main id="game" aria-label="Mia’s Little World">
     <svg id="stage" xmlns="http://www.w3.org/2000/svg" aria-label="Spielzimmer" stroke-linecap="round" stroke-linejoin="round" tabindex="-1">
       <g id="scenery" pointer-events="none"></g>
@@ -49,7 +42,7 @@
   <div id="modal" hidden></div>
   <div id="toast" role="status" aria-live="polite" hidden></div>
   <input id="import" type="file" accept=".json,application/json" hidden>
-  </div>
+  </div></div>
   <div id="startup" style="position:fixed;inset:0;background:#ffedd2;display:grid;place-content:center;text-align:center;padding:22px;color:#59374a;font-family:Fredoka,system-ui,sans-serif;z-index:100">
     <img alt="" src="./icons/icon-192.png" width="106" height="106" style="margin:0 auto;border-radius:26%">
     <h1>Mia’s Little World</h1>
